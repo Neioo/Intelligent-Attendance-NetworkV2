@@ -1,0 +1,14 @@
+[project]
+name = "model-working"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "deepface>=0.0.98",
+    "numpy>=2.2.6",
+    "pathlib>=1.0.1",
+    "streamlit>=1.53.1",
+    "tf-keras>=2.20.1",
+    "ultralytics>=8.4.8",
+]
